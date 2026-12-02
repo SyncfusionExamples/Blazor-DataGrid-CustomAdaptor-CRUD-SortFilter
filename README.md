@@ -23,38 +23,38 @@ The application uses Syncfusion's `CustomAdaptor` pattern, which extends the `Da
 
 ## Prerequisites
 
-- [.NET SDK 7.0 ](https://dotnet.microsoft.com/download/dotnet/7.0) or later
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-- [Visual Studio Code](https://code.visualstudio.com/)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Getting Started
+## Run with Visual Studio
 
-### Clone the repository
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`CustomAdaptorSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomAdaptorSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-git clone https://github.com/SyncfusionExamples/Blazor-DataGrid-CustomAdaptor-CRUD-SortFilter.git
-cd Blazor-DataGrid-CustomAdaptor-CRUD-SortFilter
+dotnet restore
 ```
 
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
+* Run the application:
 
 ```bash
-# Restore dependencies
-dotnet restore
-
-# Run the project
 dotnet run
 ```
 
 ## References
 
-**Documentation**: https://blazor.syncfusion.com/documentation/datagrid/connecting-to-adaptors/custom-adaptor
+**Documentation**: https://help.syncfusion.com/grid-sdk/blazor/data-grid/connecting-to-adaptors/custom-adaptor
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/custom-binding?theme=bootstrap5
+**Online example**: https://blazor.syncfusion.com/demos/datagrid/custom-binding?theme=fluent2
