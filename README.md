@@ -23,7 +23,7 @@ The application uses Syncfusion's `CustomAdaptor` pattern, which extends the `Da
 
 ## Prerequisites
 
-- [.NET SDK 7.0 ](https://dotnet.microsoft.com/download/dotnet/7.0) or later
+- [.NET SDK 10.0 ](https://dotnet.microsoft.com/download/dotnet/10.0) or later
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
 - [Visual Studio Code](https://code.visualstudio.com/)
 
@@ -57,4 +57,4 @@ dotnet run
 
 **Documentation**: https://blazor.syncfusion.com/documentation/datagrid/connecting-to-adaptors/custom-adaptor
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/custom-binding?theme=bootstrap5
+**Online example**: https://blazor.syncfusion.com/demos/datagrid/custom-binding?theme=fluent2
